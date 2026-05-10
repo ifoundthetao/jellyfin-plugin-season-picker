@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "7e6e8da2-5b9c-4f2a-b8d3-1a2c3d4e5f60",
+    "name": "Season Picker",
+    "description": "Adds a season picker dropdown to the season detail page, letting you jump between seasons without going back to the series page.",
+    "overview": "Replaces the static season label on the detail page with an interactive dropdown listing all seasons. Selecting a season navigates directly to it.",
+    "owner": "boltron",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.0.0.0",
+        "changelog": "Initial release.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "",
+        "checksum": "c7fbcf4a53584b80903af9ab88e02fcf",
+        "timestamp": "2026-05-10T00:00:00Z"
+      }
+    ]
+  }
+]
