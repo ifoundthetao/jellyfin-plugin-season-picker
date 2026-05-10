@@ -11,7 +11,7 @@
         "version": "1.0.0.0",
         "changelog": "Initial release.",
         "targetAbi": "10.11.0.0",
-        "sourceUrl": "",
+        "sourceUrl": "https://github.com/ifoundthetao/jellyfin-plugin-season-picker/releases/download/v1.0.0.0/season-picker_1.0.0.0.zip",
         "checksum": "c7fbcf4a53584b80903af9ab88e02fcf",
         "timestamp": "2026-05-10T00:00:00Z"
       }
